@@ -1,0 +1,3511 @@
+{
+  "dataset": "burstgpt",
+  "source": "github.com/HPMLL/BurstGPT (BurstGPT_1.csv)",
+  "num_requests": 500,
+  "avg_prompt_tokens": 546.5,
+  "avg_output_tokens": 291.9,
+  "max_prompt_tokens": 2126,
+  "max_output_tokens": 2048,
+  "requests": [
+    {
+      "req_id": "bg-0000",
+      "arrival_offset_s": 0.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 472,
+      "output_tokens": 18
+    },
+    {
+      "req_id": "bg-0001",
+      "arrival_offset_s": 40.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1087,
+      "output_tokens": 230
+    },
+    {
+      "req_id": "bg-0002",
+      "arrival_offset_s": 113.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 417,
+      "output_tokens": 276
+    },
+    {
+      "req_id": "bg-0003",
+      "arrival_offset_s": 180.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1360,
+      "output_tokens": 647
+    },
+    {
+      "req_id": "bg-0004",
+      "arrival_offset_s": 209.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 185,
+      "output_tokens": 215
+    },
+    {
+      "req_id": "bg-0005",
+      "arrival_offset_s": 228.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 586,
+      "output_tokens": 293
+    },
+    {
+      "req_id": "bg-0006",
+      "arrival_offset_s": 256.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 37,
+      "output_tokens": 1656
+    },
+    {
+      "req_id": "bg-0007",
+      "arrival_offset_s": 262.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 54,
+      "output_tokens": 503
+    },
+    {
+      "req_id": "bg-0008",
+      "arrival_offset_s": 405.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1528,
+      "output_tokens": 414
+    },
+    {
+      "req_id": "bg-0009",
+      "arrival_offset_s": 530.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 89,
+      "output_tokens": 370
+    },
+    {
+      "req_id": "bg-0010",
+      "arrival_offset_s": 555.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 549,
+      "output_tokens": 362
+    },
+    {
+      "req_id": "bg-0011",
+      "arrival_offset_s": 633.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 172,
+      "output_tokens": 69
+    },
+    {
+      "req_id": "bg-0012",
+      "arrival_offset_s": 681.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 969,
+      "output_tokens": 206
+    },
+    {
+      "req_id": "bg-0013",
+      "arrival_offset_s": 736.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 97,
+      "output_tokens": 137
+    },
+    {
+      "req_id": "bg-0014",
+      "arrival_offset_s": 766.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 1574,
+      "output_tokens": 501
+    },
+    {
+      "req_id": "bg-0015",
+      "arrival_offset_s": 816.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 253,
+      "output_tokens": 239
+    },
+    {
+      "req_id": "bg-0016",
+      "arrival_offset_s": 961.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 23,
+      "output_tokens": 344
+    },
+    {
+      "req_id": "bg-0017",
+      "arrival_offset_s": 969.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 509,
+      "output_tokens": 207
+    },
+    {
+      "req_id": "bg-0018",
+      "arrival_offset_s": 1023.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 387,
+      "output_tokens": 349
+    },
+    {
+      "req_id": "bg-0019",
+      "arrival_offset_s": 1067.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 733,
+      "output_tokens": 180
+    },
+    {
+      "req_id": "bg-0021",
+      "arrival_offset_s": 1124.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1305,
+      "output_tokens": 477
+    },
+    {
+      "req_id": "bg-0022",
+      "arrival_offset_s": 1273.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 17,
+      "output_tokens": 382
+    },
+    {
+      "req_id": "bg-0023",
+      "arrival_offset_s": 1444.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 601,
+      "output_tokens": 557
+    },
+    {
+      "req_id": "bg-0024",
+      "arrival_offset_s": 1606.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 1327,
+      "output_tokens": 239
+    },
+    {
+      "req_id": "bg-0025",
+      "arrival_offset_s": 1775.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1437,
+      "output_tokens": 181
+    },
+    {
+      "req_id": "bg-0026",
+      "arrival_offset_s": 2064.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1336,
+      "output_tokens": 245
+    },
+    {
+      "req_id": "bg-0027",
+      "arrival_offset_s": 2168.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 19,
+      "output_tokens": 440
+    },
+    {
+      "req_id": "bg-0028",
+      "arrival_offset_s": 2268.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 92,
+      "output_tokens": 95
+    },
+    {
+      "req_id": "bg-0029",
+      "arrival_offset_s": 2288.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 507,
+      "output_tokens": 448
+    },
+    {
+      "req_id": "bg-0030",
+      "arrival_offset_s": 2574.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 938,
+      "output_tokens": 263
+    },
+    {
+      "req_id": "bg-0031",
+      "arrival_offset_s": 2579.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1544,
+      "output_tokens": 608
+    },
+    {
+      "req_id": "bg-0032",
+      "arrival_offset_s": 2603.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 1840,
+      "output_tokens": 378
+    },
+    {
+      "req_id": "bg-0033",
+      "arrival_offset_s": 2679.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 991,
+      "output_tokens": 462
+    },
+    {
+      "req_id": "bg-0034",
+      "arrival_offset_s": 2821.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1109,
+      "output_tokens": 329
+    },
+    {
+      "req_id": "bg-0035",
+      "arrival_offset_s": 3004.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1476,
+      "output_tokens": 443
+    },
+    {
+      "req_id": "bg-0036",
+      "arrival_offset_s": 3086.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 14,
+      "output_tokens": 11
+    },
+    {
+      "req_id": "bg-0037",
+      "arrival_offset_s": 3227.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 1741,
+      "output_tokens": 428
+    },
+    {
+      "req_id": "bg-0039",
+      "arrival_offset_s": 4569.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1306,
+      "output_tokens": 267
+    },
+    {
+      "req_id": "bg-0042",
+      "arrival_offset_s": 4793.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 614,
+      "output_tokens": 323
+    },
+    {
+      "req_id": "bg-0043",
+      "arrival_offset_s": 5807.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1960,
+      "output_tokens": 136
+    },
+    {
+      "req_id": "bg-0044",
+      "arrival_offset_s": 6044.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1698,
+      "output_tokens": 627
+    },
+    {
+      "req_id": "bg-0045",
+      "arrival_offset_s": 6258.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1907,
+      "output_tokens": 616
+    },
+    {
+      "req_id": "bg-0046",
+      "arrival_offset_s": 6494.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 137,
+      "output_tokens": 225
+    },
+    {
+      "req_id": "bg-0047",
+      "arrival_offset_s": 6877.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 20,
+      "output_tokens": 86
+    },
+    {
+      "req_id": "bg-0048",
+      "arrival_offset_s": 6993.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 127,
+      "output_tokens": 268
+    },
+    {
+      "req_id": "bg-0049",
+      "arrival_offset_s": 7437.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 665,
+      "output_tokens": 167
+    },
+    {
+      "req_id": "bg-0050",
+      "arrival_offset_s": 7977.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 855,
+      "output_tokens": 297
+    },
+    {
+      "req_id": "bg-0051",
+      "arrival_offset_s": 8047.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 1191,
+      "output_tokens": 30
+    },
+    {
+      "req_id": "bg-0052",
+      "arrival_offset_s": 8121.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 18,
+      "output_tokens": 67
+    },
+    {
+      "req_id": "bg-0053",
+      "arrival_offset_s": 8203.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 101,
+      "output_tokens": 148
+    },
+    {
+      "req_id": "bg-0054",
+      "arrival_offset_s": 8206.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 112,
+      "output_tokens": 336
+    },
+    {
+      "req_id": "bg-0055",
+      "arrival_offset_s": 8253.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 264,
+      "output_tokens": 76
+    },
+    {
+      "req_id": "bg-0056",
+      "arrival_offset_s": 8676.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 82,
+      "output_tokens": 343
+    },
+    {
+      "req_id": "bg-0057",
+      "arrival_offset_s": 8777.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 506,
+      "output_tokens": 343
+    },
+    {
+      "req_id": "bg-0058",
+      "arrival_offset_s": 8984.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 530,
+      "output_tokens": 339
+    },
+    {
+      "req_id": "bg-0059",
+      "arrival_offset_s": 9010.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 942,
+      "output_tokens": 396
+    },
+    {
+      "req_id": "bg-0060",
+      "arrival_offset_s": 9413.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1364,
+      "output_tokens": 416
+    },
+    {
+      "req_id": "bg-0061",
+      "arrival_offset_s": 10200.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 122,
+      "output_tokens": 496
+    },
+    {
+      "req_id": "bg-0062",
+      "arrival_offset_s": 10409.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 24,
+      "output_tokens": 63
+    },
+    {
+      "req_id": "bg-0063",
+      "arrival_offset_s": 10438.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 698,
+      "output_tokens": 258
+    },
+    {
+      "req_id": "bg-0064",
+      "arrival_offset_s": 10572.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 103,
+      "output_tokens": 76
+    },
+    {
+      "req_id": "bg-0065",
+      "arrival_offset_s": 10595.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1073,
+      "output_tokens": 129
+    },
+    {
+      "req_id": "bg-0066",
+      "arrival_offset_s": 10598.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 200,
+      "output_tokens": 95
+    },
+    {
+      "req_id": "bg-0067",
+      "arrival_offset_s": 10631.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1282,
+      "output_tokens": 188
+    },
+    {
+      "req_id": "bg-0068",
+      "arrival_offset_s": 10664.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1762,
+      "output_tokens": 418
+    },
+    {
+      "req_id": "bg-0069",
+      "arrival_offset_s": 10735.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1625,
+      "output_tokens": 268
+    },
+    {
+      "req_id": "bg-0070",
+      "arrival_offset_s": 10755.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 25,
+      "output_tokens": 326
+    },
+    {
+      "req_id": "bg-0071",
+      "arrival_offset_s": 10755.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1639,
+      "output_tokens": 188
+    },
+    {
+      "req_id": "bg-0072",
+      "arrival_offset_s": 10807.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 42,
+      "output_tokens": 197
+    },
+    {
+      "req_id": "bg-0073",
+      "arrival_offset_s": 10820.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1637,
+      "output_tokens": 231
+    },
+    {
+      "req_id": "bg-0074",
+      "arrival_offset_s": 10944.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1701,
+      "output_tokens": 381
+    },
+    {
+      "req_id": "bg-0075",
+      "arrival_offset_s": 10990.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 383,
+      "output_tokens": 319
+    },
+    {
+      "req_id": "bg-0076",
+      "arrival_offset_s": 11091.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 266,
+      "output_tokens": 246
+    },
+    {
+      "req_id": "bg-0077",
+      "arrival_offset_s": 11406.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1450,
+      "output_tokens": 497
+    },
+    {
+      "req_id": "bg-0078",
+      "arrival_offset_s": 11512.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1631,
+      "output_tokens": 422
+    },
+    {
+      "req_id": "bg-0079",
+      "arrival_offset_s": 11534.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 540,
+      "output_tokens": 285
+    },
+    {
+      "req_id": "bg-0080",
+      "arrival_offset_s": 11637.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1797,
+      "output_tokens": 577
+    },
+    {
+      "req_id": "bg-0082",
+      "arrival_offset_s": 11812.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 20,
+      "output_tokens": 310
+    },
+    {
+      "req_id": "bg-0083",
+      "arrival_offset_s": 11848.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 352,
+      "output_tokens": 298
+    },
+    {
+      "req_id": "bg-0084",
+      "arrival_offset_s": 12555.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 726,
+      "output_tokens": 334
+    },
+    {
+      "req_id": "bg-0085",
+      "arrival_offset_s": 14613.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 870,
+      "output_tokens": 269
+    },
+    {
+      "req_id": "bg-0086",
+      "arrival_offset_s": 19015.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 66,
+      "output_tokens": 342
+    },
+    {
+      "req_id": "bg-0087",
+      "arrival_offset_s": 19103.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 478,
+      "output_tokens": 296
+    },
+    {
+      "req_id": "bg-0088",
+      "arrival_offset_s": 19494.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 837,
+      "output_tokens": 292
+    },
+    {
+      "req_id": "bg-0089",
+      "arrival_offset_s": 19596.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1152,
+      "output_tokens": 237
+    },
+    {
+      "req_id": "bg-0090",
+      "arrival_offset_s": 20283.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 42,
+      "output_tokens": 17
+    },
+    {
+      "req_id": "bg-0091",
+      "arrival_offset_s": 26934.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 29,
+      "output_tokens": 69
+    },
+    {
+      "req_id": "bg-0092",
+      "arrival_offset_s": 27032.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 136,
+      "output_tokens": 74
+    },
+    {
+      "req_id": "bg-0093",
+      "arrival_offset_s": 27157.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 229,
+      "output_tokens": 69
+    },
+    {
+      "req_id": "bg-0094",
+      "arrival_offset_s": 27302.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 326,
+      "output_tokens": 66
+    },
+    {
+      "req_id": "bg-0095",
+      "arrival_offset_s": 27889.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 408,
+      "output_tokens": 322
+    },
+    {
+      "req_id": "bg-0096",
+      "arrival_offset_s": 27943.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 667,
+      "output_tokens": 79
+    },
+    {
+      "req_id": "bg-0097",
+      "arrival_offset_s": 28384.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 657,
+      "output_tokens": 192
+    },
+    {
+      "req_id": "bg-0098",
+      "arrival_offset_s": 28431.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 788,
+      "output_tokens": 292
+    },
+    {
+      "req_id": "bg-0099",
+      "arrival_offset_s": 28566.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1035,
+      "output_tokens": 227
+    },
+    {
+      "req_id": "bg-0100",
+      "arrival_offset_s": 28760.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 930,
+      "output_tokens": 83
+    },
+    {
+      "req_id": "bg-0101",
+      "arrival_offset_s": 28824.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 929,
+      "output_tokens": 80
+    },
+    {
+      "req_id": "bg-0102",
+      "arrival_offset_s": 29445.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 36,
+      "output_tokens": 14
+    },
+    {
+      "req_id": "bg-0103",
+      "arrival_offset_s": 29544.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 103,
+      "output_tokens": 23
+    },
+    {
+      "req_id": "bg-0104",
+      "arrival_offset_s": 29563.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 209,
+      "output_tokens": 242
+    },
+    {
+      "req_id": "bg-0105",
+      "arrival_offset_s": 29643.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 505,
+      "output_tokens": 166
+    },
+    {
+      "req_id": "bg-0106",
+      "arrival_offset_s": 29817.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 166,
+      "output_tokens": 34
+    },
+    {
+      "req_id": "bg-0107",
+      "arrival_offset_s": 29827.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 19,
+      "output_tokens": 326
+    },
+    {
+      "req_id": "bg-0108",
+      "arrival_offset_s": 29843.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 239,
+      "output_tokens": 30
+    },
+    {
+      "req_id": "bg-0109",
+      "arrival_offset_s": 29865.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 357,
+      "output_tokens": 559
+    },
+    {
+      "req_id": "bg-0110",
+      "arrival_offset_s": 29902.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 320,
+      "output_tokens": 28
+    },
+    {
+      "req_id": "bg-0111",
+      "arrival_offset_s": 29982.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 333,
+      "output_tokens": 35
+    },
+    {
+      "req_id": "bg-0112",
+      "arrival_offset_s": 29987.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 342,
+      "output_tokens": 11
+    },
+    {
+      "req_id": "bg-0113",
+      "arrival_offset_s": 30019.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 353,
+      "output_tokens": 62
+    },
+    {
+      "req_id": "bg-0114",
+      "arrival_offset_s": 30091.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 26,
+      "output_tokens": 205
+    },
+    {
+      "req_id": "bg-0115",
+      "arrival_offset_s": 30319.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 950,
+      "output_tokens": 67
+    },
+    {
+      "req_id": "bg-0116",
+      "arrival_offset_s": 30337.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 249,
+      "output_tokens": 229
+    },
+    {
+      "req_id": "bg-0117",
+      "arrival_offset_s": 30343.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 926,
+      "output_tokens": 73
+    },
+    {
+      "req_id": "bg-0118",
+      "arrival_offset_s": 30363.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 495,
+      "output_tokens": 270
+    },
+    {
+      "req_id": "bg-0119",
+      "arrival_offset_s": 30366.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 807,
+      "output_tokens": 73
+    },
+    {
+      "req_id": "bg-0120",
+      "arrival_offset_s": 30388.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 587,
+      "output_tokens": 96
+    },
+    {
+      "req_id": "bg-0124",
+      "arrival_offset_s": 30417.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1539,
+      "output_tokens": 82
+    },
+    {
+      "req_id": "bg-0125",
+      "arrival_offset_s": 30419.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 428,
+      "output_tokens": 194
+    },
+    {
+      "req_id": "bg-0126",
+      "arrival_offset_s": 30471.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 434,
+      "output_tokens": 1018
+    },
+    {
+      "req_id": "bg-0127",
+      "arrival_offset_s": 30523.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 561,
+      "output_tokens": 79
+    },
+    {
+      "req_id": "bg-0128",
+      "arrival_offset_s": 30596.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 565,
+      "output_tokens": 90
+    },
+    {
+      "req_id": "bg-0129",
+      "arrival_offset_s": 30607.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 31,
+      "output_tokens": 144
+    },
+    {
+      "req_id": "bg-0130",
+      "arrival_offset_s": 30644.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 21,
+      "output_tokens": 16
+    },
+    {
+      "req_id": "bg-0131",
+      "arrival_offset_s": 30649.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 578,
+      "output_tokens": 300
+    },
+    {
+      "req_id": "bg-0132",
+      "arrival_offset_s": 30672.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 68,
+      "output_tokens": 232
+    },
+    {
+      "req_id": "bg-0133",
+      "arrival_offset_s": 30790.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 14,
+      "output_tokens": 423
+    },
+    {
+      "req_id": "bg-0134",
+      "arrival_offset_s": 30847.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 839,
+      "output_tokens": 465
+    },
+    {
+      "req_id": "bg-0135",
+      "arrival_offset_s": 30873.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 447,
+      "output_tokens": 381
+    },
+    {
+      "req_id": "bg-0136",
+      "arrival_offset_s": 30894.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 838,
+      "output_tokens": 436
+    },
+    {
+      "req_id": "bg-0137",
+      "arrival_offset_s": 31158.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1107,
+      "output_tokens": 288
+    },
+    {
+      "req_id": "bg-0138",
+      "arrival_offset_s": 31239.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1306,
+      "output_tokens": 245
+    },
+    {
+      "req_id": "bg-0139",
+      "arrival_offset_s": 31288.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1458,
+      "output_tokens": 366
+    },
+    {
+      "req_id": "bg-0140",
+      "arrival_offset_s": 31385.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1524,
+      "output_tokens": 427
+    },
+    {
+      "req_id": "bg-0141",
+      "arrival_offset_s": 31453.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1435,
+      "output_tokens": 462
+    },
+    {
+      "req_id": "bg-0142",
+      "arrival_offset_s": 31785.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1618,
+      "output_tokens": 161
+    },
+    {
+      "req_id": "bg-0143",
+      "arrival_offset_s": 31805.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1536,
+      "output_tokens": 208
+    },
+    {
+      "req_id": "bg-0144",
+      "arrival_offset_s": 31821.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1385,
+      "output_tokens": 150
+    },
+    {
+      "req_id": "bg-0145",
+      "arrival_offset_s": 31836.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1113,
+      "output_tokens": 197
+    },
+    {
+      "req_id": "bg-0146",
+      "arrival_offset_s": 31901.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 109,
+      "output_tokens": 1413
+    },
+    {
+      "req_id": "bg-0147",
+      "arrival_offset_s": 31980.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 45,
+      "output_tokens": 972
+    },
+    {
+      "req_id": "bg-0148",
+      "arrival_offset_s": 31989.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 36,
+      "output_tokens": 307
+    },
+    {
+      "req_id": "bg-0149",
+      "arrival_offset_s": 31999.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 380,
+      "output_tokens": 210
+    },
+    {
+      "req_id": "bg-0150",
+      "arrival_offset_s": 32029.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 28,
+      "output_tokens": 62
+    },
+    {
+      "req_id": "bg-0151",
+      "arrival_offset_s": 32114.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 42,
+      "output_tokens": 954
+    },
+    {
+      "req_id": "bg-0152",
+      "arrival_offset_s": 32180.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 246,
+      "output_tokens": 130
+    },
+    {
+      "req_id": "bg-0153",
+      "arrival_offset_s": 32242.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 395,
+      "output_tokens": 787
+    },
+    {
+      "req_id": "bg-0154",
+      "arrival_offset_s": 32306.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1254,
+      "output_tokens": 312
+    },
+    {
+      "req_id": "bg-0155",
+      "arrival_offset_s": 32382.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 840,
+      "output_tokens": 246
+    },
+    {
+      "req_id": "bg-0156",
+      "arrival_offset_s": 32483.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1169,
+      "output_tokens": 845
+    },
+    {
+      "req_id": "bg-0157",
+      "arrival_offset_s": 32556.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1304,
+      "output_tokens": 343
+    },
+    {
+      "req_id": "bg-0158",
+      "arrival_offset_s": 32577.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 19,
+      "output_tokens": 56
+    },
+    {
+      "req_id": "bg-0159",
+      "arrival_offset_s": 32594.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 92,
+      "output_tokens": 252
+    },
+    {
+      "req_id": "bg-0160",
+      "arrival_offset_s": 32596.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 69,
+      "output_tokens": 381
+    },
+    {
+      "req_id": "bg-0161",
+      "arrival_offset_s": 32620.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 10,
+      "output_tokens": 318
+    },
+    {
+      "req_id": "bg-0162",
+      "arrival_offset_s": 32651.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 531,
+      "output_tokens": 40
+    },
+    {
+      "req_id": "bg-0163",
+      "arrival_offset_s": 32658.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 23,
+      "output_tokens": 426
+    },
+    {
+      "req_id": "bg-0164",
+      "arrival_offset_s": 32669.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 49,
+      "output_tokens": 11
+    },
+    {
+      "req_id": "bg-0165",
+      "arrival_offset_s": 32673.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 40,
+      "output_tokens": 541
+    },
+    {
+      "req_id": "bg-0166",
+      "arrival_offset_s": 32675.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 99,
+      "output_tokens": 470
+    },
+    {
+      "req_id": "bg-0167",
+      "arrival_offset_s": 32693.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 134,
+      "output_tokens": 55
+    },
+    {
+      "req_id": "bg-0168",
+      "arrival_offset_s": 32815.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 42,
+      "output_tokens": 1362
+    },
+    {
+      "req_id": "bg-0169",
+      "arrival_offset_s": 32910.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1877,
+      "output_tokens": 455
+    },
+    {
+      "req_id": "bg-0170",
+      "arrival_offset_s": 32941.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 12,
+      "output_tokens": 391
+    },
+    {
+      "req_id": "bg-0171",
+      "arrival_offset_s": 33012.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 302,
+      "output_tokens": 119
+    },
+    {
+      "req_id": "bg-0172",
+      "arrival_offset_s": 33030.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 447,
+      "output_tokens": 639
+    },
+    {
+      "req_id": "bg-0173",
+      "arrival_offset_s": 33037.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 10,
+      "output_tokens": 3
+    },
+    {
+      "req_id": "bg-0174",
+      "arrival_offset_s": 33063.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 26,
+      "output_tokens": 67
+    },
+    {
+      "req_id": "bg-0175",
+      "arrival_offset_s": 33067.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 103,
+      "output_tokens": 16
+    },
+    {
+      "req_id": "bg-0177",
+      "arrival_offset_s": 33106.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1737,
+      "output_tokens": 300
+    },
+    {
+      "req_id": "bg-0178",
+      "arrival_offset_s": 33201.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 22,
+      "output_tokens": 416
+    },
+    {
+      "req_id": "bg-0179",
+      "arrival_offset_s": 33307.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 111,
+      "output_tokens": 1158
+    },
+    {
+      "req_id": "bg-0180",
+      "arrival_offset_s": 33308.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 100,
+      "output_tokens": 104
+    },
+    {
+      "req_id": "bg-0181",
+      "arrival_offset_s": 33319.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1416,
+      "output_tokens": 586
+    },
+    {
+      "req_id": "bg-0182",
+      "arrival_offset_s": 33366.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 39,
+      "output_tokens": 1238
+    },
+    {
+      "req_id": "bg-0183",
+      "arrival_offset_s": 33402.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 22,
+      "output_tokens": 287
+    },
+    {
+      "req_id": "bg-0184",
+      "arrival_offset_s": 33406.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 13,
+      "output_tokens": 4
+    },
+    {
+      "req_id": "bg-0185",
+      "arrival_offset_s": 33408.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 405,
+      "output_tokens": 256
+    },
+    {
+      "req_id": "bg-0186",
+      "arrival_offset_s": 33432.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 38,
+      "output_tokens": 19
+    },
+    {
+      "req_id": "bg-0187",
+      "arrival_offset_s": 33449.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 708,
+      "output_tokens": 44
+    },
+    {
+      "req_id": "bg-0188",
+      "arrival_offset_s": 33476.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 963,
+      "output_tokens": 109
+    },
+    {
+      "req_id": "bg-0189",
+      "arrival_offset_s": 33504.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1276,
+      "output_tokens": 266
+    },
+    {
+      "req_id": "bg-0190",
+      "arrival_offset_s": 33505.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1065,
+      "output_tokens": 524
+    },
+    {
+      "req_id": "bg-0191",
+      "arrival_offset_s": 33522.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 271,
+      "output_tokens": 54
+    },
+    {
+      "req_id": "bg-0192",
+      "arrival_offset_s": 33576.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1314,
+      "output_tokens": 1903
+    },
+    {
+      "req_id": "bg-0193",
+      "arrival_offset_s": 33597.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 337,
+      "output_tokens": 356
+    },
+    {
+      "req_id": "bg-0194",
+      "arrival_offset_s": 33627.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 123,
+      "output_tokens": 261
+    },
+    {
+      "req_id": "bg-0195",
+      "arrival_offset_s": 33627.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 387,
+      "output_tokens": 58
+    },
+    {
+      "req_id": "bg-0196",
+      "arrival_offset_s": 33632.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 102,
+      "output_tokens": 36
+    },
+    {
+      "req_id": "bg-0197",
+      "arrival_offset_s": 33691.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 854,
+      "output_tokens": 350
+    },
+    {
+      "req_id": "bg-0198",
+      "arrival_offset_s": 33742.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 522,
+      "output_tokens": 65
+    },
+    {
+      "req_id": "bg-0199",
+      "arrival_offset_s": 33779.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 916,
+      "output_tokens": 484
+    },
+    {
+      "req_id": "bg-0200",
+      "arrival_offset_s": 33805.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 603,
+      "output_tokens": 6
+    },
+    {
+      "req_id": "bg-0201",
+      "arrival_offset_s": 33845.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 628,
+      "output_tokens": 495
+    },
+    {
+      "req_id": "bg-0202",
+      "arrival_offset_s": 33861.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 31,
+      "output_tokens": 26
+    },
+    {
+      "req_id": "bg-0203",
+      "arrival_offset_s": 34010.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 16,
+      "output_tokens": 421
+    },
+    {
+      "req_id": "bg-0204",
+      "arrival_offset_s": 34011.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1640,
+      "output_tokens": 664
+    },
+    {
+      "req_id": "bg-0205",
+      "arrival_offset_s": 34030.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1232,
+      "output_tokens": 438
+    },
+    {
+      "req_id": "bg-0206",
+      "arrival_offset_s": 34045.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 489,
+      "output_tokens": 92
+    },
+    {
+      "req_id": "bg-0207",
+      "arrival_offset_s": 34063.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 40,
+      "output_tokens": 1092
+    },
+    {
+      "req_id": "bg-0208",
+      "arrival_offset_s": 34064.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 461,
+      "output_tokens": 496
+    },
+    {
+      "req_id": "bg-0209",
+      "arrival_offset_s": 34071.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 362,
+      "output_tokens": 155
+    },
+    {
+      "req_id": "bg-0210",
+      "arrival_offset_s": 34082.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 149,
+      "output_tokens": 3
+    },
+    {
+      "req_id": "bg-0211",
+      "arrival_offset_s": 34095.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1540,
+      "output_tokens": 35
+    },
+    {
+      "req_id": "bg-0212",
+      "arrival_offset_s": 34097.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 974,
+      "output_tokens": 513
+    },
+    {
+      "req_id": "bg-0213",
+      "arrival_offset_s": 34100.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 541,
+      "output_tokens": 201
+    },
+    {
+      "req_id": "bg-0214",
+      "arrival_offset_s": 34112.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 954,
+      "output_tokens": 51
+    },
+    {
+      "req_id": "bg-0215",
+      "arrival_offset_s": 34121.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 930,
+      "output_tokens": 92
+    },
+    {
+      "req_id": "bg-0216",
+      "arrival_offset_s": 34124.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 34,
+      "output_tokens": 15
+    },
+    {
+      "req_id": "bg-0217",
+      "arrival_offset_s": 34134.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1169,
+      "output_tokens": 2019
+    },
+    {
+      "req_id": "bg-0218",
+      "arrival_offset_s": 34141.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 1512,
+      "output_tokens": 368
+    },
+    {
+      "req_id": "bg-0219",
+      "arrival_offset_s": 34168.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1994,
+      "output_tokens": 570
+    },
+    {
+      "req_id": "bg-0220",
+      "arrival_offset_s": 34168.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 489,
+      "output_tokens": 338
+    },
+    {
+      "req_id": "bg-0221",
+      "arrival_offset_s": 34188.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 72,
+      "output_tokens": 19
+    },
+    {
+      "req_id": "bg-0222",
+      "arrival_offset_s": 34241.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1692,
+      "output_tokens": 401
+    },
+    {
+      "req_id": "bg-0223",
+      "arrival_offset_s": 34252.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 849,
+      "output_tokens": 5
+    },
+    {
+      "req_id": "bg-0224",
+      "arrival_offset_s": 34266.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 490,
+      "output_tokens": 27
+    },
+    {
+      "req_id": "bg-0225",
+      "arrival_offset_s": 34268.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 205,
+      "output_tokens": 144
+    },
+    {
+      "req_id": "bg-0226",
+      "arrival_offset_s": 34273.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1390,
+      "output_tokens": 260
+    },
+    {
+      "req_id": "bg-0227",
+      "arrival_offset_s": 34286.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 547,
+      "output_tokens": 302
+    },
+    {
+      "req_id": "bg-0228",
+      "arrival_offset_s": 34289.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 32,
+      "output_tokens": 262
+    },
+    {
+      "req_id": "bg-0229",
+      "arrival_offset_s": 34315.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1021,
+      "output_tokens": 335
+    },
+    {
+      "req_id": "bg-0230",
+      "arrival_offset_s": 34318.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 122,
+      "output_tokens": 376
+    },
+    {
+      "req_id": "bg-0231",
+      "arrival_offset_s": 34342.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1844,
+      "output_tokens": 233
+    },
+    {
+      "req_id": "bg-0232",
+      "arrival_offset_s": 34347.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 98,
+      "output_tokens": 33
+    },
+    {
+      "req_id": "bg-0233",
+      "arrival_offset_s": 34379.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 436,
+      "output_tokens": 31
+    },
+    {
+      "req_id": "bg-0234",
+      "arrival_offset_s": 34400.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 30,
+      "output_tokens": 294
+    },
+    {
+      "req_id": "bg-0235",
+      "arrival_offset_s": 34415.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 55,
+      "output_tokens": 34
+    },
+    {
+      "req_id": "bg-0236",
+      "arrival_offset_s": 34439.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 16,
+      "output_tokens": 199
+    },
+    {
+      "req_id": "bg-0237",
+      "arrival_offset_s": 34520.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 704,
+      "output_tokens": 331
+    },
+    {
+      "req_id": "bg-0238",
+      "arrival_offset_s": 34529.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 71,
+      "output_tokens": 731
+    },
+    {
+      "req_id": "bg-0239",
+      "arrival_offset_s": 34537.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 47,
+      "output_tokens": 32
+    },
+    {
+      "req_id": "bg-0240",
+      "arrival_offset_s": 34555.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1298,
+      "output_tokens": 630
+    },
+    {
+      "req_id": "bg-0241",
+      "arrival_offset_s": 34596.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 15,
+      "output_tokens": 115
+    },
+    {
+      "req_id": "bg-0242",
+      "arrival_offset_s": 34610.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 145,
+      "output_tokens": 314
+    },
+    {
+      "req_id": "bg-0244",
+      "arrival_offset_s": 34675.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 477,
+      "output_tokens": 297
+    },
+    {
+      "req_id": "bg-0245",
+      "arrival_offset_s": 34741.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 189,
+      "output_tokens": 253
+    },
+    {
+      "req_id": "bg-0246",
+      "arrival_offset_s": 34753.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 418,
+      "output_tokens": 95
+    },
+    {
+      "req_id": "bg-0247",
+      "arrival_offset_s": 34765.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 585,
+      "output_tokens": 26
+    },
+    {
+      "req_id": "bg-0248",
+      "arrival_offset_s": 34797.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 757,
+      "output_tokens": 211
+    },
+    {
+      "req_id": "bg-0249",
+      "arrival_offset_s": 34813.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 705,
+      "output_tokens": 299
+    },
+    {
+      "req_id": "bg-0250",
+      "arrival_offset_s": 34819.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 203,
+      "output_tokens": 200
+    },
+    {
+      "req_id": "bg-0251",
+      "arrival_offset_s": 34827.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 17,
+      "output_tokens": 114
+    },
+    {
+      "req_id": "bg-0252",
+      "arrival_offset_s": 34863.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 22,
+      "output_tokens": 29
+    },
+    {
+      "req_id": "bg-0253",
+      "arrival_offset_s": 34871.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 210,
+      "output_tokens": 416
+    },
+    {
+      "req_id": "bg-0254",
+      "arrival_offset_s": 34885.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 978,
+      "output_tokens": 197
+    },
+    {
+      "req_id": "bg-0255",
+      "arrival_offset_s": 34891.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 188,
+      "output_tokens": 181
+    },
+    {
+      "req_id": "bg-0256",
+      "arrival_offset_s": 34906.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 226,
+      "output_tokens": 362
+    },
+    {
+      "req_id": "bg-0257",
+      "arrival_offset_s": 34914.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 16,
+      "output_tokens": 18
+    },
+    {
+      "req_id": "bg-0258",
+      "arrival_offset_s": 34923.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 45,
+      "output_tokens": 14
+    },
+    {
+      "req_id": "bg-0259",
+      "arrival_offset_s": 34938.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 163,
+      "output_tokens": 19
+    },
+    {
+      "req_id": "bg-0261",
+      "arrival_offset_s": 34981.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1258,
+      "output_tokens": 384
+    },
+    {
+      "req_id": "bg-0262",
+      "arrival_offset_s": 34983.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1956,
+      "output_tokens": 353
+    },
+    {
+      "req_id": "bg-0263",
+      "arrival_offset_s": 34990.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 389,
+      "output_tokens": 221
+    },
+    {
+      "req_id": "bg-0264",
+      "arrival_offset_s": 35011.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1046,
+      "output_tokens": 395
+    },
+    {
+      "req_id": "bg-0265",
+      "arrival_offset_s": 35051.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 867,
+      "output_tokens": 30
+    },
+    {
+      "req_id": "bg-0266",
+      "arrival_offset_s": 35082.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 145,
+      "output_tokens": 618
+    },
+    {
+      "req_id": "bg-0267",
+      "arrival_offset_s": 35091.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 603,
+      "output_tokens": 339
+    },
+    {
+      "req_id": "bg-0268",
+      "arrival_offset_s": 35127.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 19,
+      "output_tokens": 380
+    },
+    {
+      "req_id": "bg-0269",
+      "arrival_offset_s": 35129.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 870,
+      "output_tokens": 80
+    },
+    {
+      "req_id": "bg-0270",
+      "arrival_offset_s": 35133.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 72,
+      "output_tokens": 13
+    },
+    {
+      "req_id": "bg-0271",
+      "arrival_offset_s": 35137.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 963,
+      "output_tokens": 90
+    },
+    {
+      "req_id": "bg-0272",
+      "arrival_offset_s": 35144.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 33,
+      "output_tokens": 82
+    },
+    {
+      "req_id": "bg-0273",
+      "arrival_offset_s": 35151.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 342,
+      "output_tokens": 231
+    },
+    {
+      "req_id": "bg-0274",
+      "arrival_offset_s": 35156.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 161,
+      "output_tokens": 22
+    },
+    {
+      "req_id": "bg-0275",
+      "arrival_offset_s": 35163.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 419,
+      "output_tokens": 385
+    },
+    {
+      "req_id": "bg-0276",
+      "arrival_offset_s": 35173.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 244,
+      "output_tokens": 149
+    },
+    {
+      "req_id": "bg-0277",
+      "arrival_offset_s": 35179.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 66,
+      "output_tokens": 36
+    },
+    {
+      "req_id": "bg-0278",
+      "arrival_offset_s": 35215.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 162,
+      "output_tokens": 14
+    },
+    {
+      "req_id": "bg-0279",
+      "arrival_offset_s": 35222.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 210,
+      "output_tokens": 17
+    },
+    {
+      "req_id": "bg-0280",
+      "arrival_offset_s": 35230.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 862,
+      "output_tokens": 214
+    },
+    {
+      "req_id": "bg-0281",
+      "arrival_offset_s": 35239.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 263,
+      "output_tokens": 17
+    },
+    {
+      "req_id": "bg-0282",
+      "arrival_offset_s": 35241.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 168,
+      "output_tokens": 35
+    },
+    {
+      "req_id": "bg-0283",
+      "arrival_offset_s": 35253.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1122,
+      "output_tokens": 59
+    },
+    {
+      "req_id": "bg-0284",
+      "arrival_offset_s": 35255.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1036,
+      "output_tokens": 13
+    },
+    {
+      "req_id": "bg-0285",
+      "arrival_offset_s": 35261.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 353,
+      "output_tokens": 15
+    },
+    {
+      "req_id": "bg-0286",
+      "arrival_offset_s": 35288.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 354,
+      "output_tokens": 342
+    },
+    {
+      "req_id": "bg-0287",
+      "arrival_offset_s": 35314.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 302,
+      "output_tokens": 887
+    },
+    {
+      "req_id": "bg-0288",
+      "arrival_offset_s": 35364.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 723,
+      "output_tokens": 541
+    },
+    {
+      "req_id": "bg-0289",
+      "arrival_offset_s": 35365.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1202,
+      "output_tokens": 157
+    },
+    {
+      "req_id": "bg-0290",
+      "arrival_offset_s": 35369.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 466,
+      "output_tokens": 60
+    },
+    {
+      "req_id": "bg-0291",
+      "arrival_offset_s": 35398.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 217,
+      "output_tokens": 241
+    },
+    {
+      "req_id": "bg-0292",
+      "arrival_offset_s": 35405.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 25,
+      "output_tokens": 57
+    },
+    {
+      "req_id": "bg-0293",
+      "arrival_offset_s": 35410.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1360,
+      "output_tokens": 702
+    },
+    {
+      "req_id": "bg-0294",
+      "arrival_offset_s": 35421.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 70,
+      "output_tokens": 82
+    },
+    {
+      "req_id": "bg-0295",
+      "arrival_offset_s": 35424.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 10,
+      "output_tokens": 111
+    },
+    {
+      "req_id": "bg-0296",
+      "arrival_offset_s": 35448.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 140,
+      "output_tokens": 98
+    },
+    {
+      "req_id": "bg-0297",
+      "arrival_offset_s": 35454.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 20,
+      "output_tokens": 556
+    },
+    {
+      "req_id": "bg-0298",
+      "arrival_offset_s": 35515.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 590,
+      "output_tokens": 93
+    },
+    {
+      "req_id": "bg-0299",
+      "arrival_offset_s": 35536.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 308,
+      "output_tokens": 151
+    },
+    {
+      "req_id": "bg-0300",
+      "arrival_offset_s": 35571.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 58,
+      "output_tokens": 26
+    },
+    {
+      "req_id": "bg-0301",
+      "arrival_offset_s": 35606.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 35,
+      "output_tokens": 12
+    },
+    {
+      "req_id": "bg-0302",
+      "arrival_offset_s": 35642.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 74,
+      "output_tokens": 19
+    },
+    {
+      "req_id": "bg-0303",
+      "arrival_offset_s": 35741.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 15,
+      "output_tokens": 38
+    },
+    {
+      "req_id": "bg-0305",
+      "arrival_offset_s": 35771.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 396,
+      "output_tokens": 333
+    },
+    {
+      "req_id": "bg-0306",
+      "arrival_offset_s": 35783.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 247,
+      "output_tokens": 506
+    },
+    {
+      "req_id": "bg-0307",
+      "arrival_offset_s": 35791.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 757,
+      "output_tokens": 356
+    },
+    {
+      "req_id": "bg-0308",
+      "arrival_offset_s": 35811.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 45,
+      "output_tokens": 32
+    },
+    {
+      "req_id": "bg-0309",
+      "arrival_offset_s": 35832.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 273,
+      "output_tokens": 25
+    },
+    {
+      "req_id": "bg-0310",
+      "arrival_offset_s": 35856.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 274,
+      "output_tokens": 442
+    },
+    {
+      "req_id": "bg-0311",
+      "arrival_offset_s": 35871.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1130,
+      "output_tokens": 812
+    },
+    {
+      "req_id": "bg-0312",
+      "arrival_offset_s": 35889.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 820,
+      "output_tokens": 26
+    },
+    {
+      "req_id": "bg-0313",
+      "arrival_offset_s": 35893.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 788,
+      "output_tokens": 188
+    },
+    {
+      "req_id": "bg-0314",
+      "arrival_offset_s": 35916.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 18,
+      "output_tokens": 412
+    },
+    {
+      "req_id": "bg-0315",
+      "arrival_offset_s": 35949.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 179,
+      "output_tokens": 329
+    },
+    {
+      "req_id": "bg-0316",
+      "arrival_offset_s": 35970.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 19,
+      "output_tokens": 38
+    },
+    {
+      "req_id": "bg-0317",
+      "arrival_offset_s": 36016.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 23,
+      "output_tokens": 27
+    },
+    {
+      "req_id": "bg-0318",
+      "arrival_offset_s": 36020.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1286,
+      "output_tokens": 16
+    },
+    {
+      "req_id": "bg-0319",
+      "arrival_offset_s": 36038.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 535,
+      "output_tokens": 297
+    },
+    {
+      "req_id": "bg-0320",
+      "arrival_offset_s": 36050.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 17,
+      "output_tokens": 7
+    },
+    {
+      "req_id": "bg-0321",
+      "arrival_offset_s": 36064.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 36,
+      "output_tokens": 24
+    },
+    {
+      "req_id": "bg-0322",
+      "arrival_offset_s": 36069.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 992,
+      "output_tokens": 15
+    },
+    {
+      "req_id": "bg-0323",
+      "arrival_offset_s": 36092.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 695,
+      "output_tokens": 16
+    },
+    {
+      "req_id": "bg-0324",
+      "arrival_offset_s": 36109.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 36,
+      "output_tokens": 238
+    },
+    {
+      "req_id": "bg-0325",
+      "arrival_offset_s": 36111.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 146,
+      "output_tokens": 299
+    },
+    {
+      "req_id": "bg-0326",
+      "arrival_offset_s": 36116.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 149,
+      "output_tokens": 256
+    },
+    {
+      "req_id": "bg-0327",
+      "arrival_offset_s": 36160.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 73,
+      "output_tokens": 273
+    },
+    {
+      "req_id": "bg-0328",
+      "arrival_offset_s": 36168.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 985,
+      "output_tokens": 74
+    },
+    {
+      "req_id": "bg-0329",
+      "arrival_offset_s": 36190.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 18,
+      "output_tokens": 457
+    },
+    {
+      "req_id": "bg-0330",
+      "arrival_offset_s": 36241.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 1958,
+      "output_tokens": 737
+    },
+    {
+      "req_id": "bg-0331",
+      "arrival_offset_s": 36277.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 36,
+      "output_tokens": 505
+    },
+    {
+      "req_id": "bg-0332",
+      "arrival_offset_s": 36281.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 66,
+      "output_tokens": 17
+    },
+    {
+      "req_id": "bg-0333",
+      "arrival_offset_s": 36303.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 88,
+      "output_tokens": 300
+    },
+    {
+      "req_id": "bg-0334",
+      "arrival_offset_s": 36304.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 203,
+      "output_tokens": 285
+    },
+    {
+      "req_id": "bg-0335",
+      "arrival_offset_s": 36338.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 232,
+      "output_tokens": 514
+    },
+    {
+      "req_id": "bg-0336",
+      "arrival_offset_s": 36347.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 74,
+      "output_tokens": 404
+    },
+    {
+      "req_id": "bg-0337",
+      "arrival_offset_s": 36357.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 537,
+      "output_tokens": 249
+    },
+    {
+      "req_id": "bg-0339",
+      "arrival_offset_s": 36380.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 567,
+      "output_tokens": 416
+    },
+    {
+      "req_id": "bg-0340",
+      "arrival_offset_s": 36430.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 14,
+      "output_tokens": 203
+    },
+    {
+      "req_id": "bg-0341",
+      "arrival_offset_s": 36442.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 995,
+      "output_tokens": 454
+    },
+    {
+      "req_id": "bg-0342",
+      "arrival_offset_s": 36466.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 836,
+      "output_tokens": 701
+    },
+    {
+      "req_id": "bg-0343",
+      "arrival_offset_s": 36474.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 81,
+      "output_tokens": 999
+    },
+    {
+      "req_id": "bg-0344",
+      "arrival_offset_s": 36511.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 477,
+      "output_tokens": 163
+    },
+    {
+      "req_id": "bg-0345",
+      "arrival_offset_s": 36586.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1098,
+      "output_tokens": 721
+    },
+    {
+      "req_id": "bg-0346",
+      "arrival_offset_s": 36602.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 29,
+      "output_tokens": 2
+    },
+    {
+      "req_id": "bg-0347",
+      "arrival_offset_s": 36612.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 24,
+      "output_tokens": 14
+    },
+    {
+      "req_id": "bg-0348",
+      "arrival_offset_s": 36621.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 1475,
+      "output_tokens": 485
+    },
+    {
+      "req_id": "bg-0349",
+      "arrival_offset_s": 36633.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 1025,
+      "output_tokens": 405
+    },
+    {
+      "req_id": "bg-0350",
+      "arrival_offset_s": 36641.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 391,
+      "output_tokens": 25
+    },
+    {
+      "req_id": "bg-0351",
+      "arrival_offset_s": 36642.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 48,
+      "output_tokens": 11
+    },
+    {
+      "req_id": "bg-0352",
+      "arrival_offset_s": 36655.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 69,
+      "output_tokens": 14
+    },
+    {
+      "req_id": "bg-0353",
+      "arrival_offset_s": 36660.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 36,
+      "output_tokens": 370
+    },
+    {
+      "req_id": "bg-0354",
+      "arrival_offset_s": 36668.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 347,
+      "output_tokens": 147
+    },
+    {
+      "req_id": "bg-0355",
+      "arrival_offset_s": 36695.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1847,
+      "output_tokens": 1362
+    },
+    {
+      "req_id": "bg-0356",
+      "arrival_offset_s": 36696.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 510,
+      "output_tokens": 599
+    },
+    {
+      "req_id": "bg-0357",
+      "arrival_offset_s": 36711.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 20,
+      "output_tokens": 606
+    },
+    {
+      "req_id": "bg-0358",
+      "arrival_offset_s": 36733.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 20,
+      "output_tokens": 171
+    },
+    {
+      "req_id": "bg-0361",
+      "arrival_offset_s": 36784.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 26,
+      "output_tokens": 23
+    },
+    {
+      "req_id": "bg-0362",
+      "arrival_offset_s": 36786.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 299,
+      "output_tokens": 20
+    },
+    {
+      "req_id": "bg-0363",
+      "arrival_offset_s": 36799.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 1995,
+      "output_tokens": 663
+    },
+    {
+      "req_id": "bg-0364",
+      "arrival_offset_s": 36800.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 59,
+      "output_tokens": 31
+    },
+    {
+      "req_id": "bg-0365",
+      "arrival_offset_s": 36831.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1365,
+      "output_tokens": 214
+    },
+    {
+      "req_id": "bg-0366",
+      "arrival_offset_s": 36845.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1595,
+      "output_tokens": 354
+    },
+    {
+      "req_id": "bg-0367",
+      "arrival_offset_s": 36863.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 500,
+      "output_tokens": 238
+    },
+    {
+      "req_id": "bg-0368",
+      "arrival_offset_s": 36878.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 51,
+      "output_tokens": 1442
+    },
+    {
+      "req_id": "bg-0369",
+      "arrival_offset_s": 36910.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 2126,
+      "output_tokens": 379
+    },
+    {
+      "req_id": "bg-0370",
+      "arrival_offset_s": 36917.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 33,
+      "output_tokens": 81
+    },
+    {
+      "req_id": "bg-0371",
+      "arrival_offset_s": 36963.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 79,
+      "output_tokens": 59
+    },
+    {
+      "req_id": "bg-0372",
+      "arrival_offset_s": 36984.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 145,
+      "output_tokens": 45
+    },
+    {
+      "req_id": "bg-0373",
+      "arrival_offset_s": 36985.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 118,
+      "output_tokens": 24
+    },
+    {
+      "req_id": "bg-0374",
+      "arrival_offset_s": 36988.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 222,
+      "output_tokens": 43
+    },
+    {
+      "req_id": "bg-0375",
+      "arrival_offset_s": 36992.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 21,
+      "output_tokens": 387
+    },
+    {
+      "req_id": "bg-0376",
+      "arrival_offset_s": 36995.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 752,
+      "output_tokens": 280
+    },
+    {
+      "req_id": "bg-0377",
+      "arrival_offset_s": 37001.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 158,
+      "output_tokens": 104
+    },
+    {
+      "req_id": "bg-0378",
+      "arrival_offset_s": 37003.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 170,
+      "output_tokens": 14
+    },
+    {
+      "req_id": "bg-0379",
+      "arrival_offset_s": 37048.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 290,
+      "output_tokens": 90
+    },
+    {
+      "req_id": "bg-0380",
+      "arrival_offset_s": 37076.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 601,
+      "output_tokens": 327
+    },
+    {
+      "req_id": "bg-0381",
+      "arrival_offset_s": 37101.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 29,
+      "output_tokens": 213
+    },
+    {
+      "req_id": "bg-0382",
+      "arrival_offset_s": 37112.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 112,
+      "output_tokens": 110
+    },
+    {
+      "req_id": "bg-0383",
+      "arrival_offset_s": 37135.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 50,
+      "output_tokens": 962
+    },
+    {
+      "req_id": "bg-0384",
+      "arrival_offset_s": 37143.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 733,
+      "output_tokens": 311
+    },
+    {
+      "req_id": "bg-0385",
+      "arrival_offset_s": 37173.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 9,
+      "output_tokens": 9
+    },
+    {
+      "req_id": "bg-0386",
+      "arrival_offset_s": 37177.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 40,
+      "output_tokens": 11
+    },
+    {
+      "req_id": "bg-0387",
+      "arrival_offset_s": 37178.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 41,
+      "output_tokens": 552
+    },
+    {
+      "req_id": "bg-0388",
+      "arrival_offset_s": 37184.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1544,
+      "output_tokens": 1421
+    },
+    {
+      "req_id": "bg-0389",
+      "arrival_offset_s": 37193.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 28,
+      "output_tokens": 231
+    },
+    {
+      "req_id": "bg-0390",
+      "arrival_offset_s": 37196.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 24,
+      "output_tokens": 443
+    },
+    {
+      "req_id": "bg-0391",
+      "arrival_offset_s": 37213.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 657,
+      "output_tokens": 1011
+    },
+    {
+      "req_id": "bg-0392",
+      "arrival_offset_s": 37223.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 60,
+      "output_tokens": 46
+    },
+    {
+      "req_id": "bg-0393",
+      "arrival_offset_s": 37230.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 275,
+      "output_tokens": 225
+    },
+    {
+      "req_id": "bg-0396",
+      "arrival_offset_s": 37250.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 50,
+      "output_tokens": 1143
+    },
+    {
+      "req_id": "bg-0397",
+      "arrival_offset_s": 37267.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 251,
+      "output_tokens": 23
+    },
+    {
+      "req_id": "bg-0398",
+      "arrival_offset_s": 37269.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 18,
+      "output_tokens": 70
+    },
+    {
+      "req_id": "bg-0399",
+      "arrival_offset_s": 37269.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 67,
+      "output_tokens": 58
+    },
+    {
+      "req_id": "bg-0400",
+      "arrival_offset_s": 37272.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 281,
+      "output_tokens": 239
+    },
+    {
+      "req_id": "bg-0401",
+      "arrival_offset_s": 37286.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1061,
+      "output_tokens": 1161
+    },
+    {
+      "req_id": "bg-0402",
+      "arrival_offset_s": 37309.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 484,
+      "output_tokens": 308
+    },
+    {
+      "req_id": "bg-0403",
+      "arrival_offset_s": 37311.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 126,
+      "output_tokens": 43
+    },
+    {
+      "req_id": "bg-0404",
+      "arrival_offset_s": 37332.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 723,
+      "output_tokens": 170
+    },
+    {
+      "req_id": "bg-0405",
+      "arrival_offset_s": 37335.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 50,
+      "output_tokens": 1265
+    },
+    {
+      "req_id": "bg-0406",
+      "arrival_offset_s": 37337.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 967,
+      "output_tokens": 357
+    },
+    {
+      "req_id": "bg-0407",
+      "arrival_offset_s": 37371.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 106,
+      "output_tokens": 329
+    },
+    {
+      "req_id": "bg-0408",
+      "arrival_offset_s": 37373.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 815,
+      "output_tokens": 717
+    },
+    {
+      "req_id": "bg-0409",
+      "arrival_offset_s": 37375.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 301,
+      "output_tokens": 28
+    },
+    {
+      "req_id": "bg-0410",
+      "arrival_offset_s": 37384.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1364,
+      "output_tokens": 1331
+    },
+    {
+      "req_id": "bg-0411",
+      "arrival_offset_s": 37403.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 449,
+      "output_tokens": 192
+    },
+    {
+      "req_id": "bg-0412",
+      "arrival_offset_s": 37437.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 96,
+      "output_tokens": 260
+    },
+    {
+      "req_id": "bg-0413",
+      "arrival_offset_s": 37449.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 757,
+      "output_tokens": 351
+    },
+    {
+      "req_id": "bg-0414",
+      "arrival_offset_s": 37476.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1571,
+      "output_tokens": 434
+    },
+    {
+      "req_id": "bg-0415",
+      "arrival_offset_s": 37533.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 690,
+      "output_tokens": 170
+    },
+    {
+      "req_id": "bg-0416",
+      "arrival_offset_s": 37543.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 502,
+      "output_tokens": 234
+    },
+    {
+      "req_id": "bg-0417",
+      "arrival_offset_s": 37568.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 71,
+      "output_tokens": 40
+    },
+    {
+      "req_id": "bg-0418",
+      "arrival_offset_s": 37671.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 312,
+      "output_tokens": 204
+    },
+    {
+      "req_id": "bg-0419",
+      "arrival_offset_s": 37780.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 19,
+      "output_tokens": 320
+    },
+    {
+      "req_id": "bg-0420",
+      "arrival_offset_s": 37783.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 401,
+      "output_tokens": 102
+    },
+    {
+      "req_id": "bg-0421",
+      "arrival_offset_s": 37801.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 248,
+      "output_tokens": 53
+    },
+    {
+      "req_id": "bg-0422",
+      "arrival_offset_s": 37803.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 386,
+      "output_tokens": 17
+    },
+    {
+      "req_id": "bg-0423",
+      "arrival_offset_s": 37820.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 27,
+      "output_tokens": 18
+    },
+    {
+      "req_id": "bg-0424",
+      "arrival_offset_s": 37826.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 749,
+      "output_tokens": 344
+    },
+    {
+      "req_id": "bg-0425",
+      "arrival_offset_s": 37839.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 19,
+      "output_tokens": 232
+    },
+    {
+      "req_id": "bg-0426",
+      "arrival_offset_s": 37842.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 28,
+      "output_tokens": 53
+    },
+    {
+      "req_id": "bg-0428",
+      "arrival_offset_s": 37863.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 27,
+      "output_tokens": 209
+    },
+    {
+      "req_id": "bg-0429",
+      "arrival_offset_s": 37868.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 79,
+      "output_tokens": 62
+    },
+    {
+      "req_id": "bg-0430",
+      "arrival_offset_s": 37874.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 36,
+      "output_tokens": 513
+    },
+    {
+      "req_id": "bg-0431",
+      "arrival_offset_s": 37874.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 268,
+      "output_tokens": 32
+    },
+    {
+      "req_id": "bg-0432",
+      "arrival_offset_s": 37881.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 244,
+      "output_tokens": 65
+    },
+    {
+      "req_id": "bg-0434",
+      "arrival_offset_s": 37909.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 91,
+      "output_tokens": 63
+    },
+    {
+      "req_id": "bg-0435",
+      "arrival_offset_s": 37924.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 170,
+      "output_tokens": 42
+    },
+    {
+      "req_id": "bg-0436",
+      "arrival_offset_s": 37977.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 258,
+      "output_tokens": 171
+    },
+    {
+      "req_id": "bg-0437",
+      "arrival_offset_s": 37992.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 40,
+      "output_tokens": 2048
+    },
+    {
+      "req_id": "bg-0438",
+      "arrival_offset_s": 38012.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 989,
+      "output_tokens": 206
+    },
+    {
+      "req_id": "bg-0439",
+      "arrival_offset_s": 38014.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 536,
+      "output_tokens": 236
+    },
+    {
+      "req_id": "bg-0440",
+      "arrival_offset_s": 38023.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 580,
+      "output_tokens": 56
+    },
+    {
+      "req_id": "bg-0441",
+      "arrival_offset_s": 38025.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 815,
+      "output_tokens": 433
+    },
+    {
+      "req_id": "bg-0442",
+      "arrival_offset_s": 38036.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 359,
+      "output_tokens": 22
+    },
+    {
+      "req_id": "bg-0443",
+      "arrival_offset_s": 38037.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 35,
+      "output_tokens": 452
+    },
+    {
+      "req_id": "bg-0444",
+      "arrival_offset_s": 38049.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 524,
+      "output_tokens": 716
+    },
+    {
+      "req_id": "bg-0445",
+      "arrival_offset_s": 38057.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1275,
+      "output_tokens": 694
+    },
+    {
+      "req_id": "bg-0446",
+      "arrival_offset_s": 38064.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 472,
+      "output_tokens": 213
+    },
+    {
+      "req_id": "bg-0447",
+      "arrival_offset_s": 38065.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 437,
+      "output_tokens": 31
+    },
+    {
+      "req_id": "bg-0448",
+      "arrival_offset_s": 38068.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1130,
+      "output_tokens": 519
+    },
+    {
+      "req_id": "bg-0449",
+      "arrival_offset_s": 38069.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 19,
+      "output_tokens": 307
+    },
+    {
+      "req_id": "bg-0450",
+      "arrival_offset_s": 38086.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1263,
+      "output_tokens": 707
+    },
+    {
+      "req_id": "bg-0451",
+      "arrival_offset_s": 38099.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 13,
+      "output_tokens": 68
+    },
+    {
+      "req_id": "bg-0452",
+      "arrival_offset_s": 38100.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 374,
+      "output_tokens": 827
+    },
+    {
+      "req_id": "bg-0453",
+      "arrival_offset_s": 38109.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 100,
+      "output_tokens": 8
+    },
+    {
+      "req_id": "bg-0454",
+      "arrival_offset_s": 38146.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 338,
+      "output_tokens": 71
+    },
+    {
+      "req_id": "bg-0455",
+      "arrival_offset_s": 38167.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 426,
+      "output_tokens": 369
+    },
+    {
+      "req_id": "bg-0456",
+      "arrival_offset_s": 38174.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1965,
+      "output_tokens": 516
+    },
+    {
+      "req_id": "bg-0457",
+      "arrival_offset_s": 38210.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 114,
+      "output_tokens": 366
+    },
+    {
+      "req_id": "bg-0458",
+      "arrival_offset_s": 38230.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 517,
+      "output_tokens": 27
+    },
+    {
+      "req_id": "bg-0459",
+      "arrival_offset_s": 38251.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 46,
+      "output_tokens": 462
+    },
+    {
+      "req_id": "bg-0460",
+      "arrival_offset_s": 38264.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 63,
+      "output_tokens": 388
+    },
+    {
+      "req_id": "bg-0461",
+      "arrival_offset_s": 38304.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1299,
+      "output_tokens": 267
+    },
+    {
+      "req_id": "bg-0462",
+      "arrival_offset_s": 38313.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 355,
+      "output_tokens": 456
+    },
+    {
+      "req_id": "bg-0463",
+      "arrival_offset_s": 38316.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 1422,
+      "output_tokens": 348
+    },
+    {
+      "req_id": "bg-0464",
+      "arrival_offset_s": 38340.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 492,
+      "output_tokens": 536
+    },
+    {
+      "req_id": "bg-0465",
+      "arrival_offset_s": 38349.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 599,
+      "output_tokens": 112
+    },
+    {
+      "req_id": "bg-0466",
+      "arrival_offset_s": 38366.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1676,
+      "output_tokens": 559
+    },
+    {
+      "req_id": "bg-0467",
+      "arrival_offset_s": 38422.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 72,
+      "output_tokens": 15
+    },
+    {
+      "req_id": "bg-0468",
+      "arrival_offset_s": 38444.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 13,
+      "output_tokens": 85
+    },
+    {
+      "req_id": "bg-0469",
+      "arrival_offset_s": 38452.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 157,
+      "output_tokens": 11
+    },
+    {
+      "req_id": "bg-0470",
+      "arrival_offset_s": 38462.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 32,
+      "output_tokens": 176
+    },
+    {
+      "req_id": "bg-0471",
+      "arrival_offset_s": 38474.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 255,
+      "output_tokens": 17
+    },
+    {
+      "req_id": "bg-0472",
+      "arrival_offset_s": 38487.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 353,
+      "output_tokens": 19
+    },
+    {
+      "req_id": "bg-0473",
+      "arrival_offset_s": 38496.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 454,
+      "output_tokens": 14
+    },
+    {
+      "req_id": "bg-0474",
+      "arrival_offset_s": 38508.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 288,
+      "output_tokens": 252
+    },
+    {
+      "req_id": "bg-0475",
+      "arrival_offset_s": 38510.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 668,
+      "output_tokens": 473
+    },
+    {
+      "req_id": "bg-0476",
+      "arrival_offset_s": 38520.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 321,
+      "output_tokens": 851
+    },
+    {
+      "req_id": "bg-0477",
+      "arrival_offset_s": 38586.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 516,
+      "output_tokens": 647
+    },
+    {
+      "req_id": "bg-0478",
+      "arrival_offset_s": 38595.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 22,
+      "output_tokens": 242
+    },
+    {
+      "req_id": "bg-0479",
+      "arrival_offset_s": 38612.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 52,
+      "output_tokens": 180
+    },
+    {
+      "req_id": "bg-0480",
+      "arrival_offset_s": 38615.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 86,
+      "output_tokens": 577
+    },
+    {
+      "req_id": "bg-0481",
+      "arrival_offset_s": 38644.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 36,
+      "output_tokens": 19
+    },
+    {
+      "req_id": "bg-0482",
+      "arrival_offset_s": 38675.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 86,
+      "output_tokens": 411
+    },
+    {
+      "req_id": "bg-0483",
+      "arrival_offset_s": 38701.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 491,
+      "output_tokens": 179
+    },
+    {
+      "req_id": "bg-0484",
+      "arrival_offset_s": 38715.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 2016,
+      "output_tokens": 182
+    },
+    {
+      "req_id": "bg-0485",
+      "arrival_offset_s": 38717.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 10,
+      "output_tokens": 85
+    },
+    {
+      "req_id": "bg-0486",
+      "arrival_offset_s": 38746.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1276,
+      "output_tokens": 213
+    },
+    {
+      "req_id": "bg-0487",
+      "arrival_offset_s": 38764.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 122,
+      "output_tokens": 10
+    },
+    {
+      "req_id": "bg-0488",
+      "arrival_offset_s": 38788.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1042,
+      "output_tokens": 20
+    },
+    {
+      "req_id": "bg-0489",
+      "arrival_offset_s": 38793.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 68,
+      "output_tokens": 427
+    },
+    {
+      "req_id": "bg-0490",
+      "arrival_offset_s": 38832.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1180,
+      "output_tokens": 524
+    },
+    {
+      "req_id": "bg-0491",
+      "arrival_offset_s": 38832.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 99,
+      "output_tokens": 112
+    },
+    {
+      "req_id": "bg-0492",
+      "arrival_offset_s": 38911.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1711,
+      "output_tokens": 220
+    },
+    {
+      "req_id": "bg-0493",
+      "arrival_offset_s": 38913.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 37,
+      "output_tokens": 558
+    },
+    {
+      "req_id": "bg-0494",
+      "arrival_offset_s": 38915.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 242,
+      "output_tokens": 94
+    },
+    {
+      "req_id": "bg-0495",
+      "arrival_offset_s": 38923.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 169,
+      "output_tokens": 18
+    },
+    {
+      "req_id": "bg-0496",
+      "arrival_offset_s": 38927.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1269,
+      "output_tokens": 87
+    },
+    {
+      "req_id": "bg-0497",
+      "arrival_offset_s": 38932.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 764,
+      "output_tokens": 225
+    },
+    {
+      "req_id": "bg-0498",
+      "arrival_offset_s": 38953.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 384,
+      "output_tokens": 231
+    },
+    {
+      "req_id": "bg-0499",
+      "arrival_offset_s": 38965.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1912,
+      "output_tokens": 99
+    },
+    {
+      "req_id": "bg-0500",
+      "arrival_offset_s": 38970.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 47,
+      "output_tokens": 600
+    },
+    {
+      "req_id": "bg-0501",
+      "arrival_offset_s": 38972.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 717,
+      "output_tokens": 133
+    },
+    {
+      "req_id": "bg-0502",
+      "arrival_offset_s": 38984.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 81,
+      "output_tokens": 420
+    },
+    {
+      "req_id": "bg-0503",
+      "arrival_offset_s": 39031.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 648,
+      "output_tokens": 377
+    },
+    {
+      "req_id": "bg-0504",
+      "arrival_offset_s": 39053.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1462,
+      "output_tokens": 175
+    },
+    {
+      "req_id": "bg-0505",
+      "arrival_offset_s": 39068.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 150,
+      "output_tokens": 331
+    },
+    {
+      "req_id": "bg-0507",
+      "arrival_offset_s": 39089.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1462,
+      "output_tokens": 420
+    },
+    {
+      "req_id": "bg-0508",
+      "arrival_offset_s": 39107.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 1069,
+      "output_tokens": 366
+    },
+    {
+      "req_id": "bg-0509",
+      "arrival_offset_s": 39138.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1030,
+      "output_tokens": 461
+    },
+    {
+      "req_id": "bg-0510",
+      "arrival_offset_s": 39143.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1450,
+      "output_tokens": 483
+    },
+    {
+      "req_id": "bg-0511",
+      "arrival_offset_s": 39164.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1317,
+      "output_tokens": 191
+    },
+    {
+      "req_id": "bg-0512",
+      "arrival_offset_s": 39174.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 529,
+      "output_tokens": 48
+    },
+    {
+      "req_id": "bg-0513",
+      "arrival_offset_s": 39178.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 183,
+      "output_tokens": 72
+    },
+    {
+      "req_id": "bg-0514",
+      "arrival_offset_s": 39202.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 2039,
+      "output_tokens": 571
+    },
+    {
+      "req_id": "bg-0515",
+      "arrival_offset_s": 39218.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1286,
+      "output_tokens": 444
+    },
+    {
+      "req_id": "bg-0516",
+      "arrival_offset_s": 39243.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1382,
+      "output_tokens": 288
+    },
+    {
+      "req_id": "bg-0517",
+      "arrival_offset_s": 39257.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 1387,
+      "output_tokens": 131
+    },
+    {
+      "req_id": "bg-0518",
+      "arrival_offset_s": 39263.0,
+      "model_tier": "GPT-4",
+      "prompt_tokens": 550,
+      "output_tokens": 394
+    },
+    {
+      "req_id": "bg-0519",
+      "arrival_offset_s": 39276.0,
+      "model_tier": "ChatGPT",
+      "prompt_tokens": 21,
+      "output_tokens": 16
+    }
+  ]
+}

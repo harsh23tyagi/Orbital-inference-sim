@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orbital Constellation Engine — Live SGP4 Visualizer</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0b1120;
+      color: #e2e8f0;
+      padding: 20px;
+      line-height: 1.45;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+    .card {
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+    .title { font-size: 18px; font-weight: 600; color: #f8fafc; }
+    .sub { font-size: 13px; color: #94a3b8; margin-top: 2px; }
+    .badges { display: flex; align-items: center; gap: 8px; }
+    .badge {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid #334155;
+      background: #1e293b;
+    }
+    .badge.up { background: rgba(16,185,129,0.15); color: #34d399; border-color: rgba(16,185,129,0.45); }
+    .badge.down { background: rgba(244,63,94,0.15); color: #fb7185; border-color: rgba(244,63,94,0.45); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: #cbd5e1; }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+    .ring { width: 10px; height: 10px; border-radius: 50%; border: 2px solid #a855f7; display: inline-block; }
+    .dash { width: 16px; border-top: 2px dashed #22d3ee; display: inline-block; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 6px; }
+    button {
+      background: #1e293b;
+      color: #e2e8f0;
+      border: 1px solid #334155;
+      border-radius: 7px;
+      padding: 6px 11px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    button:hover { background: #273449; }
+    button.primary { background: #2563eb; border-color: #3b82f6; color: #ffffff; font-weight: 600; }
+    button.primary:hover { background: #1d4ed8; }
+    canvas.map {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+      border: 1px solid #1f2937;
+      background: #070b14;
+    }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 12px; }
+    input[type="range"] { flex: 1; min-width: 220px; accent-color: #3b82f6; cursor: pointer; }
+    .tl-header { display: flex; justify-content: space-between; font-size: 12px; color: #94a3b8; margin-top: 12px; margin-bottom: 6px; }
+    canvas.timeline {
+      width: 100%;
+      height: 28px;
+      display: block;
+      border-radius: 6px;
+      border: 1px solid #1f2937;
+      cursor: pointer;
+    }
+    .grid { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 8px; }
+    th { text-align: left; color: #94a3b8; font-weight: 500; padding: 8px 6px; border-bottom: 1px solid #1f2937; }
+    td { padding: 8px 6px; border-bottom: 1px solid #1e293b; }
+    .pill-safe { background: rgba(16,185,129,0.15); color: #34d399; padding: 2px 8px; border-radius: 5px; font-weight: 600; }
+    .pill-risk { background: rgba(245,158,11,0.15); color: #fbbf24; padding: 2px 8px; border-radius: 5px; font-weight: 600; }
+    .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+    .stat-box { background: #0b1120; border: 1px solid #1f2937; border-radius: 8px; padding: 10px; }
+    .stat-label { font-size: 12px; color: #94a3b8; }
+    .stat-val { font-size: 18px; font-weight: 600; color: #f8fafc; margin-top: 3px; }
+    .isl-bar { margin-top: 10px; background: #0b1120; border: 1px solid #1f2937; border-radius: 8px; padding: 10px; font-size: 12px; color: #94a3b8; }
+    .isl-bar strong { color: #22d3ee; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card header">
+      <div>
+        <div class="title">LEO Constellation Engine — Live SGP4 Visualizer</div>
+        <div class="sub">18 real ~550 km LEO satellites (CelesTrak TLEs) over <span id="gs-name" style="color:#f8fafc;font-weight:500;">Loading...</span> · 10° elevation mask · 2-hour window</div>
+      </div>
+      <div class="badges">
+        <span id="link-badge" class="badge">LOADING...</span>
+        <span id="clock-badge" class="badge mono">t = 0000s (00:00)</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="toolbar">
+        <div class="legend">
+          <span><i class="dot" style="background:#10b981;"></i> Visible (AOS)</span>
+          <span><i class="dot" style="background:#f59e0b;"></i> Setting (&lt;60s T_LOS)</span>
+          <span><i class="dot" style="background:#94a3b8;"></i> Blackout (Sunlit)</span>
+          <span><i class="ring"></i> In Eclipse (0W Solar)</span>
+          <span><i class="dash"></i> Laser ISL (&le;2500 km)</span>
+        </div>
+        <div class="btn-group">
+          <button id="btn-jump-trap">Jump: T_LOS=5s Trap (1800s)</button>
+          <button id="btn-jump-blackout">Jump: Blackout (1200s)</button>
+          <button id="btn-jump-pass">Jump: Long Pass (6000s)</button>
+        </div>
+      </div>
+
+      <canvas id="map-canvas" class="map" width="1140" height="520"></canvas>
+
+      <div class="controls">
+        <button id="btn-play" class="primary">Pause</button>
+        <div class="btn-group">
+          <button data-speed="1" class="speed-btn">1x</button>
+          <button data-speed="4" class="speed-btn primary">4x</button>
+          <button data-speed="10" class="speed-btn">10x</button>
+        </div>
+        <input id="time-slider" type="range" min="0" max="480" value="40" />
+      </div>
+
+      <div class="tl-header">
+        <span>2-Hour Ground Visibility Strip (click anywhere to jump)</span>
+        <span id="coverage-summary">Loading...</span>
+      </div>
+      <canvas id="timeline-canvas" class="timeline" width="1140" height="28"></canvas>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div style="font-size:14px;font-weight:600;">Active Ground-Visible Orbital GPU Nodes</div>
+          <span id="vis-count" style="font-size:12px;color:#94a3b8;">0 visible</span>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Satellite ID</th>
+              <th>Elevation</th>
+              <th>T_LOS Left</th>
+              <th>RTT (ms)</th>
+              <th>Power</th>
+              <th>Router Risk</th>
+            </tr>
+          </thead>
+          <tbody id="vis-tbody"></tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <div style="font-size:14px;font-weight:600;">2-Hour Constellation Physics</div>
+        <div class="stat-grid">
+          <div class="stat-box"><div class="stat-label">Single-Sat Uptime</div><div id="stat-single" class="stat-val">—</div></div>
+          <div class="stat-box"><div class="stat-label">Fleet Coverage</div><div id="stat-fleet" class="stat-val">—</div></div>
+          <div class="stat-box"><div class="stat-label">Multi-Sat Overlap</div><div id="stat-multi" class="stat-val">—</div></div>
+          <div class="stat-box"><div class="stat-label">Avg Eclipse Time</div><div id="stat-eclipse" class="stat-val">—</div></div>
+        </div>
+        <div class="isl-bar">Live Laser ISL Links: <strong id="isl-live">0 active pairs</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CONTINENTS = [
+      [[-168,65],[-140,70],[-125,70],[-95,72],[-80,63],[-60,47],[-67,44],[-75,35],[-81,25],[-83,30],[-97,26],[-97,18],[-87,21],[-83,10],[-78,8],[-85,11],[-105,20],[-117,32],[-124,42],[-130,54],[-152,60],[-166,60]],
+      [[-78,9],[-70,12],[-60,8],[-50,0],[-35,-6],[-38,-15],[-42,-23],[-54,-34],[-65,-42],[-68,-55],[-74,-52],[-72,-35],[-70,-18],[-81,-5],[-79,2]],
+      [[-10,36],[-9,43],[-2,48],[4,52],[8,54],[10,58],[5,61],[15,69],[28,71],[42,66],[40,50],[30,46],[24,38],[16,40],[12,44],[5,43],[-5,36]],
+      [[-17,15],[-13,28],[-6,36],[10,37],[25,32],[33,31],[43,12],[51,12],[40,-5],[35,-24],[28,-33],[18,-35],[12,-17],[9,4],[-8,5],[-16,11]],
+      [[42,66],[70,73],[105,77],[140,73],[170,66],[162,55],[140,54],[135,44],[122,38],[121,25],[108,21],[104,1],[98,8],[90,22],[78,8],[68,24],[56,26],[48,30],[36,37],[40,50]],
+      [[114,-22],[122,-17],[131,-12],[142,-11],[153,-28],[149,-37],[138,-35],[129,-32],[115,-34],[113,-26]],
+      [[-52,60],[-42,60],[-20,70],[-18,82],[-50,82],[-65,76]]
+    ];
+
+    function proj(lat, lon, w, h) {
+      return [((lon + 180) / 360) * w, ((90 - lat) / 180) * h];
+    }
+
+    async function boot() {
+      const res = await fetch('/api/constellation');
+      const DATA = await res.json();
+      const { frames, sat_ids: satIds, gs, stats } = DATA;
+
+      document.getElementById('gs-name').textContent = `${gs.name} (${gs.lat.toFixed(1)}°N, ${Math.abs(gs.lon).toFixed(1)}°W)`;
+      document.getElementById('stat-single').textContent = `${stats.avg_single_sat_visibility_pct}%`;
+      document.getElementById('stat-fleet').textContent = `${stats.constellation_any_visible_pct}%`;
+      document.getElementById('stat-multi').textContent = `${stats.constellation_multi_visible_pct}%`;
+      document.getElementById('stat-eclipse').textContent = `${stats.avg_single_sat_eclipse_pct}%`;
+      document.getElementById('coverage-summary').textContent =
+        `Visible ${stats.constellation_any_visible_pct}% · Total Blackout ${(100 - stats.constellation_any_visible_pct).toFixed(1)}%`;
+
+      const slider = document.getElementById('time-slider');
+      slider.max = frames.length - 1;
+      const mapCanvas = document.getElementById('map-canvas');
+      const ctx = mapCanvas.getContext('2d');
+      const tlCanvas = document.getElementById('timeline-canvas');
+      const tlCtx = tlCanvas.getContext('2d');
+
+      function drawTimeline(curIdx) {
+        const w = tlCanvas.width, h = tlCanvas.height;
+        tlCtx.fillStyle = '#0f172a';
+        tlCtx.fillRect(0, 0, w, h);
+        const barW = w / frames.length;
+        for (let i = 0; i < frames.length; i++) {
+          const vc = frames[i].s.filter(s => s[2] === 1).length;
+          tlCtx.fillStyle = vc >= 2 ? '#06b6d4' : (vc === 1 ? '#10b981' : '#1e293b');
+          tlCtx.fillRect(i * barW, 0, Math.ceil(barW), h);
+        }
+        const px = (curIdx / (frames.length - 1)) * w;
+        tlCtx.fillStyle = '#ffffff';
+        tlCtx.fillRect(px - 1.5, 0, 3, h);
+      }
+
+      function drawFrame(idx) {
+        const frame = frames[idx];
+        const w = mapCanvas.width, h = mapCanvas.height;
+
+        ctx.fillStyle = '#070b14';
+        ctx.fillRect(0, 0, w, h);
+
+        ctx.strokeStyle = 'rgba(148,163,184,0.12)';
+        ctx.lineWidth = 1;
+        for (let lon = -150; lon <= 150; lon += 30) {
+          const [x] = proj(0, lon, w, h);
+          ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, h); ctx.stroke();
+        }
+        for (let lat = -60; lat <= 60; lat += 30) {
+          const [, y] = proj(lat, 0, w, h);
+          ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke();
+        }
+
+        ctx.fillStyle = '#182234';
+        ctx.strokeStyle = '#293852';
+        for (const poly of CONTINENTS) {
+          ctx.beginPath();
+          poly.forEach(([lon, lat], i) => {
+            const [x, y] = proj(lat, lon, w, h);
+            if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+          });
+          ctx.closePath();
+          ctx.fill();
+          ctx.stroke();
+        }
+
+        // Ground station footprint
+        const [gx, gy] = proj(gs.lat, gs.lon, w, h);
+        const rx = (19 / 360) * w / Math.cos(gs.lat * Math.PI / 180);
+        const ry = (19 / 180) * h;
+        ctx.beginPath();
+        ctx.ellipse(gx, gy, rx, ry, 0, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(16,185,129,0.12)';
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(16,185,129,0.55)';
+        ctx.setLineDash([5, 4]);
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        // Orbital trails
+        const trailLen = 8;
+        for (let sIdx = 0; sIdx < satIds.length; sIdx++) {
+          const cur = frame.s[sIdx];
+          ctx.beginPath();
+          let prevX = null;
+          for (let k = Math.max(0, idx - trailLen); k <= idx; k++) {
+            const [lat, lon] = frames[k].s[sIdx];
+            const [x, y] = proj(lat, lon, w, h);
+            if (prevX === null || Math.abs(x - prevX) > w * 0.4) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+            prevX = x;
+          }
+          ctx.strokeStyle = cur[2] === 1
+            ? (cur[3] < 60 ? 'rgba(245,158,11,0.8)' : 'rgba(16,185,129,0.8)')
+            : 'rgba(148,163,184,0.28)';
+          ctx.lineWidth = cur[2] === 1 ? 2.2 : 1.2;
+          ctx.stroke();
+        }
+
+        // Laser ISL links
+        ctx.strokeStyle = 'rgba(34,211,238,0.7)';
+        ctx.setLineDash([4, 4]);
+        ctx.lineWidth = 1.6;
+        for (const [i, j] of frame.l) {
+          const [lat1, lon1] = frame.s[i];
+          const [lat2, lon2] = frame.s[j];
+          const [x1, y1] = proj(lat1, lon1, w, h);
+          const [x2, y2] = proj(lat2, lon2, w, h);
+          if (Math.abs(x1 - x2) < w * 0.4) {
+            ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+          }
+        }
+        ctx.setLineDash([]);
+
+        // Beams + Satellites
+        const visibleList = [];
+        for (let sIdx = 0; sIdx < satIds.length; sIdx++) {
+          const [lat, lon, vis, tLos, rtt, elev, ecl] = frame.s[sIdx];
+          const [x, y] = proj(lat, lon, w, h);
+          if (vis === 1) {
+            visibleList.push({ id: satIds[sIdx], tLos, rtt, elev, ecl });
+            ctx.beginPath(); ctx.moveTo(gx, gy); ctx.lineTo(x, y);
+            ctx.strokeStyle = tLos < 60 ? 'rgba(245,158,11,0.85)' : 'rgba(16,185,129,0.85)';
+            ctx.lineWidth = 2;
+            ctx.stroke();
+          }
+          if (ecl === 1) {
+            ctx.beginPath(); ctx.arc(x, y, vis ? 9.5 : 7.5, 0, Math.PI * 2);
+            ctx.strokeStyle = '#a855f7'; ctx.lineWidth = 2; ctx.stroke();
+          }
+          ctx.beginPath(); ctx.arc(x, y, vis ? 5.5 : 4, 0, Math.PI * 2);
+          ctx.fillStyle = vis ? (tLos < 60 ? '#f59e0b' : '#10b981') : '#94a3b8';
+          ctx.fill();
+          if (vis === 1) {
+            ctx.font = '600 12px ui-monospace, SFMono-Regular, monospace';
+            ctx.fillStyle = '#f8fafc';
+            ctx.fillText(`${satIds[sIdx]} (${tLos}s)`, x + 9, y - 6);
+          }
+        }
+
+        // Ground station pin
+        ctx.beginPath(); ctx.arc(gx, gy, 5.5, 0, Math.PI * 2);
+        ctx.fillStyle = '#ef4444'; ctx.fill();
+        ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 1.5; ctx.stroke();
+
+        // Update UI
+        const mins = String(Math.floor(frame.t / 60)).padStart(2, '0');
+        const secs = String(frame.t % 60).padStart(2, '0');
+        document.getElementById('clock-badge').textContent = `t = ${String(frame.t).padStart(4, '0')}s (${mins}:${secs})`;
+
+        const badge = document.getElementById('link-badge');
+        if (visibleList.length > 0) {
+          badge.textContent = `LINK UP · ${visibleList.length} SAT${visibleList.length > 1 ? 'S' : ''} VISIBLE`;
+          badge.className = 'badge up';
+        } else {
+          badge.textContent = 'TOTAL BLACKOUT · 0 SATS VISIBLE';
+          badge.className = 'badge down';
+        }
+
+        document.getElementById('vis-count').textContent = `${visibleList.length} visible`;
+        document.getElementById('isl-live').textContent = `${frame.l.length} active pairs`;
+
+        const tbody = document.getElementById('vis-tbody');
+        if (visibleList.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;padding:18px;color:#94a3b8;">No satellites above 10° horizon mask — terrestrial sync requests time out here.</td></tr>';
+        } else {
+          visibleList.sort((a, b) => b.tLos - a.tLos);
+          tbody.innerHTML = visibleList.map(s => `<tr>
+            <td class="mono" style="font-weight:600;color:#f8fafc;">${s.id}</td>
+            <td>${s.elev.toFixed(1)}°</td>
+            <td class="mono" style="font-weight:600;">${s.tLos}s</td>
+            <td class="mono">${s.rtt.toFixed(2)} ms</td>
+            <td style="color:${s.ecl ? '#c084fc' : '#94a3b8'};">${s.ecl ? 'Eclipse (Battery)' : 'Sunlit (100%)'}</td>
+            <td>${s.tLos < 60 ? '<span class="pill-risk">HIGH (LOS &lt;60s)</span>' : '<span class="pill-safe">SAFE WINDOW</span>'}</td>
+          </tr>`).join('');
+        }
+        drawTimeline(idx);
+      }
+
+      let currentIdx = 40;
+      let playing = true;
+      let speed = 4;
+      let lastTick = performance.now();
+
+      function loop(now) {
+        if (playing && now - lastTick >= (400 / speed)) {
+          currentIdx = (currentIdx + 1) % frames.length;
+          slider.value = currentIdx;
+          drawFrame(currentIdx);
+          lastTick = now;
+        }
+        requestAnimationFrame(loop);
+      }
+
+      slider.addEventListener('input', () => { currentIdx = parseInt(slider.value, 10); drawFrame(currentIdx); });
+      const playBtn = document.getElementById('btn-play');
+      playBtn.addEventListener('click', () => { playing = !playing; playBtn.textContent = playing ? 'Pause' : 'Play'; });
+
+      document.querySelectorAll('.speed-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          speed = parseInt(btn.dataset.speed, 10);
+          document.querySelectorAll('.speed-btn').forEach(b => b.classList.remove('primary'));
+          btn.classList.add('primary');
+        });
+      });
+
+      function jump(sec) {
+        playing = false; playBtn.textContent = 'Play';
+        currentIdx = Math.min(frames.length - 1, Math.round(sec / 15));
+        slider.value = currentIdx;
+        drawFrame(currentIdx);
+      }
+      document.getElementById('btn-jump-trap').addEventListener('click', () => jump(1800));
+      document.getElementById('btn-jump-blackout').addEventListener('click', () => jump(1200));
+      document.getElementById('btn-jump-pass').addEventListener('click', () => jump(6000));
+
+      tlCanvas.addEventListener('click', (e) => {
+        const rect = tlCanvas.getBoundingClientRect();
+        const frac = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+        currentIdx = Math.round(frac * (frames.length - 1));
+        slider.value = currentIdx;
+        drawFrame(currentIdx);
+      });
+
+      drawFrame(currentIdx);
+      requestAnimationFrame(loop);
+    }
+    boot();
+  </script>
+</body>
+</html>
