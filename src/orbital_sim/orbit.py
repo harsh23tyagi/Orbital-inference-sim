@@ -30,6 +30,37 @@ class GroundStation:
     lon_deg: float = -77.4874
     alt_km: float = 0.09
     min_elevation_deg: float = 10.0
+    fiber_rtt_ms: float = 0.0  # Terrestrial fiber RTT back to primary client region (Ashburn)
+
+
+DEFAULT_GLOBAL_STATIONS: tuple[GroundStation, ...] = (
+    GroundStation(name="Ashburn-VA", lat_deg=39.0438, lon_deg=-77.4874, alt_km=0.09, fiber_rtt_ms=0.0),
+    GroundStation(name="Oregon-US", lat_deg=45.8399, lon_deg=-119.7006, alt_km=0.14, fiber_rtt_ms=65.0),
+    GroundStation(name="Frankfurt-DE", lat_deg=50.1109, lon_deg=8.6821, alt_km=0.11, fiber_rtt_ms=85.0),
+    GroundStation(name="Svalbard-NO", lat_deg=78.2298, lon_deg=15.4078, alt_km=0.45, fiber_rtt_ms=120.0),
+)
+
+
+@dataclass(frozen=True)
+class GroundLink:
+    """Active radio link between a ground station and a visible orbital GPU node."""
+
+    station_name: str
+    fiber_rtt_ms: float
+    snapshot: SatSnapshot
+
+    @property
+    def total_rtt_ms(self) -> float:
+        return round(self.fiber_rtt_ms + (self.snapshot.rtt_ms or 0.0), 2)
+
+
+@dataclass(frozen=True)
+class AOSWindow:
+    """Earliest future Acquisition of Signal across a multi-station ground network."""
+
+    aos_t_s: int
+    station_name: str
+    fiber_rtt_ms: float
 
 
 @dataclass(frozen=True)
@@ -296,4 +327,108 @@ class ConstellationEngine:
             "avg_single_sat_eclipse_pct": round(100.0 * float(np.mean(sat_ecl_fractions)), 2),
             "constellation_any_visible_pct": round(100.0 * any_vis_steps / steps, 2),
             "constellation_multi_visible_pct": round(100.0 * multi_vis_steps / steps, 2),
+        }
+
+
+class GroundNetwork:
+    """Multi-station global ground network sharing one real SGP4 constellation."""
+
+    def __init__(
+        self,
+        tle_path: Path,
+        start_utc: datetime,
+        duration_s: int = 7200,
+        step_s: int = 1,
+        stations: tuple[GroundStation, ...] = DEFAULT_GLOBAL_STATIONS,
+    ) -> None:
+        self.duration_s = duration_s
+        self.step_s = step_s
+        self.stations: dict[str, GroundStation] = {gs.name: gs for gs in stations}
+        self.engines: dict[str, ConstellationEngine] = {
+            gs.name: ConstellationEngine(
+                tle_path=tle_path,
+                start_utc=start_utc,
+                duration_s=duration_s,
+                step_s=step_s,
+                ground_station=gs,
+            )
+            for gs in stations
+        }
+        # Primary engine used for orbit-only queries (positions, eclipse, ISL neighbors)
+        self._primary: ConstellationEngine = next(iter(self.engines.values()))
+        self.sat_ids: list[str] = self._primary.sat_ids
+
+    def visible_links(self, t_s: int) -> list[GroundLink]:
+        """Ground -> Space: return all active (ground_station, satellite) links at t_s."""
+        links: list[GroundLink] = []
+        for name, engine in self.engines.items():
+            fiber_rtt = self.stations[name].fiber_rtt_ms
+            for snap in engine.visible_satellites(t_s):
+                links.append(
+                    GroundLink(
+                        station_name=name,
+                        fiber_rtt_ms=fiber_rtt,
+                        snapshot=snap,
+                    )
+                )
+        return links
+
+    def next_aos(self, sat_id: str, after_t_s: int) -> AOSWindow | None:
+        """Space -> Ground: find the earliest t >= after_t_s when sat_id sees ANY station."""
+        start_idx = max(0, after_t_s // self.step_s)
+        total_steps = self._primary._total_steps
+        for idx in range(start_idx, total_steps):
+            best_station: str | None = None
+            best_fiber = float("inf")
+            for name, engine in self.engines.items():
+                if engine._visible[sat_id][idx]:
+                    fiber = self.stations[name].fiber_rtt_ms
+                    if fiber < best_fiber:
+                        best_fiber = fiber
+                        best_station = name
+            if best_station is not None:
+                return AOSWindow(
+                    aos_t_s=idx * self.step_s,
+                    station_name=best_station,
+                    fiber_rtt_ms=best_fiber,
+                )
+        return None
+
+    def neighbors(
+        self,
+        sat_id: str,
+        t_s: int,
+        max_isl_km: float = 2500.0,
+        max_neighbors: int = 6,
+    ) -> list[NeighborLink]:
+        """Delegate Hex-Cell Laser ISL neighbor lookup to the shared orbital positions."""
+        return self._primary.neighbors(sat_id, t_s, max_isl_km=max_isl_km, max_neighbors=max_neighbors)
+
+    def snapshot(self, station_name: str, sat_id: str, t_s: int) -> SatSnapshot:
+        """Return orbital & visibility state of sat_id relative to a specific ground station."""
+        return self.engines[station_name].snapshot(sat_id, t_s)
+
+    def summary_stats(self) -> dict:
+        """Aggregate global multi-station coverage vs. single-station Ashburn baseline."""
+        steps = self.duration_s // self.step_s + 1
+        any_vis = 0
+        multi_vis = 0
+        for idx in range(steps):
+            visible_sats = {
+                sid
+                for eng in self.engines.values()
+                for sid in self.sat_ids
+                if eng._visible[sid][idx]
+            }
+            if len(visible_sats) >= 1:
+                any_vis += 1
+            if len(visible_sats) >= 2:
+                multi_vis += 1
+
+        return {
+            "num_stations": len(self.stations),
+            "stations": list(self.stations.keys()),
+            "num_satellites": len(self.sat_ids),
+            "global_any_visible_pct": round(100.0 * any_vis / steps, 2),
+            "global_multi_visible_pct": round(100.0 * multi_vis / steps, 2),
         }
