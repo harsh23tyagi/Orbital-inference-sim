@@ -13,6 +13,7 @@ import os
 from datetime import datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from sgp4.api import jday
 
@@ -99,21 +100,28 @@ def serve(host: str = "127.0.0.1", port: int = 8765, tle_path: Path | None = Non
     index_html = (STATIC_DIR / "index.html").read_bytes()
 
     class Handler(BaseHTTPRequestHandler):
-        def do_GET(self) -> None:  # noqa: N802
-            if self.path in ("/", "/index.html"):
-                self.send_response(200)
-                self.send_header("Content-Type", "text/html; charset=utf-8")
-                self.send_header("Content-Length", str(len(index_html)))
-                self.end_headers()
-                self.wfile.write(index_html)
-            elif self.path == "/api/constellation":
-                self.send_response(200)
-                self.send_header("Content-Type", "application/json")
-                self.send_header("Content-Length", str(len(cached_json)))
-                self.end_headers()
-                self.wfile.write(cached_json)
+        def _send_bytes(self, content_type: str, body: bytes, head_only: bool = False) -> None:
+            self.send_response(200)
+            self.send_header("Content-Type", content_type)
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            if not head_only:
+                self.wfile.write(body)
+
+        def _handle(self, head_only: bool = False) -> None:
+            route = urlsplit(self.path).path
+            if route in ("", "/", "/index.html"):
+                self._send_bytes("text/html; charset=utf-8", index_html, head_only=head_only)
+            elif route == "/api/constellation":
+                self._send_bytes("application/json", cached_json, head_only=head_only)
             else:
                 self.send_error(404)
+
+        def do_GET(self) -> None:  # noqa: N802
+            self._handle(head_only=False)
+
+        def do_HEAD(self) -> None:  # noqa: N802
+            self._handle(head_only=True)
 
         def log_message(self, fmt: str, *args) -> None:
             pass  # Keep console clean
